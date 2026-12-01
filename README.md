@@ -5,7 +5,7 @@
 [![Фаза 3](https://img.shields.io/badge/Фаза_3-готово-brightgreen)](phase-3/)
 [![Фаза 4](https://img.shields.io/badge/Фаза_4-готово-brightgreen)](phase-4/)
 [![Фаза 5](https://img.shields.io/badge/Фаза_5-готово-brightgreen)](phase-5/)
-![Отчёт](https://img.shields.io/badge/Отчёт-не_начат-lightgrey)
+[![Отчёт](https://img.shields.io/badge/Отчёт-предварительный-yellow)](report/)
 
 Сквозной командный проект по дисциплине «Проектный менеджмент» (ВГУ, ФКН, ст. преп. Коротков В. В.), 2026/27 учебный год.
 
