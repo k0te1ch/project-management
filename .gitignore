@@ -4,6 +4,13 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 
+# Собранные отчёты (генерируются build_reports.py, в репозитории не хранятся)
+phase-2/*.docx
+phase-3/*.docx
+phase-4/*.docx
+phase-5/*.docx
+report/*.docx
+
 # Office temp files
 ~$*
 *.tmp
